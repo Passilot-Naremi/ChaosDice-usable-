@@ -68,6 +68,7 @@
     {"name":"sCaramell2","order":2,"path":"sprites/sCaramell2/sCaramell2.yy",},
     {"name":"sCoin","order":3,"path":"sprites/sCoin/sCoin.yy",},
     {"name":"sDealerRoll","order":2,"path":"sprites/sDealerRoll/sDealerRoll.yy",},
+    {"name":"sDealerSmug","order":6,"path":"sprites/sDealerSmug/sDealerSmug.yy",},
     {"name":"sFredbear","order":4,"path":"sprites/sFredbear/sFredbear.yy",},
     {"name":"sGambaRoomBG","order":4,"path":"sprites/sGambaRoomBG/sGambaRoomBG.yy",},
     {"name":"sGameover_Tab","order":1,"path":"sprites/sGameover_Tab/sGameover_Tab.yy",},

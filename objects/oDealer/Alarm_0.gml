@@ -2,7 +2,7 @@
 // You can write your code in this editor
 // have an amogu ඞ
 
-if !risk { // low-risk: anything can happen
+if !oPlayer.risk { // low-risk: anything can happen
 	result = choose(1,2,3,4,5); // will have up to like 50 possible results
 	switch result {
 		case 1: { Roll_FredBear(); break; }

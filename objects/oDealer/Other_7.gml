@@ -3,5 +3,6 @@
 // have an amogu ඞ
 if inAnim {
 	sprite_index = sDealer
+	image_index = 0;
 	inAnim = false
 }

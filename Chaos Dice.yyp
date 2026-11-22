@@ -102,6 +102,7 @@
     {"id":{"name":"sCoin","path":"sprites/sCoin/sCoin.yy",},},
     {"id":{"name":"sDealer","path":"sprites/sDealer/sDealer.yy",},},
     {"id":{"name":"sDealerRoll","path":"sprites/sDealerRoll/sDealerRoll.yy",},},
+    {"id":{"name":"sDealerSmug","path":"sprites/sDealerSmug/sDealerSmug.yy",},},
     {"id":{"name":"sFredbear","path":"sprites/sFredbear/sFredbear.yy",},},
     {"id":{"name":"sGambaRoomBG","path":"sprites/sGambaRoomBG/sGambaRoomBG.yy",},},
     {"id":{"name":"sGameOver_Overlay","path":"sprites/sGameOver_Overlay/sGameOver_Overlay.yy",},},

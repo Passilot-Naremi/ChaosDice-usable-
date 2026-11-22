@@ -6,6 +6,9 @@ if (hp <= 0 && alive) {
 	alive = false
 }
 
+if hp <= 3 risk = 1
+else risk = 0
+
 if !prohibited {
 	if (keyboard_check_pressed(ord("1"))) if (array_length(inventory) > 0) UseItem(0);
 	if (keyboard_check_pressed(ord("2"))) if (array_length(inventory) > 1) UseItem(1);
