@@ -14,6 +14,13 @@ function Roll_FredBear() {
 	}
 }
 
+function Roll_RedBear() {
+	with oDealer {
+		audio_play_sound(snd2, 0, 0);
+		instance_create_layer(0, 0, "Instances_2", oRedbear);
+	}
+}
+
 function Roll_Item() {
 	with oDealer {
 		audio_play_sound(snd3, 0, 0);

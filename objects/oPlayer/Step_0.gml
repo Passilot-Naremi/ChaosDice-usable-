@@ -6,7 +6,7 @@ if (hp <= 0 && alive) {
 	alive = false
 }
 
-if hp <= 3 risk = 1
+if hp <= 3 || until_pity <= 1 risk = 1
 else risk = 0
 
 if !prohibited {
@@ -16,5 +16,8 @@ if !prohibited {
 	if (keyboard_check_pressed(ord("4"))) if (array_length(inventory) > 2) UseItem(3);
 	if (keyboard_check_pressed(ord("5"))) if (array_length(inventory) > 2) UseItem(4);
 }
+
+if oPlayer.hp-oPlayer.prev_hp >= 5 oPlayer.comeback = 1
+else comeback = 0
 
 coinShower();

@@ -7,12 +7,25 @@ for (var i = 1; i <= hp; i++) {
 	else blend = c_white
 	draw_sprite_ext(sHP_Shard, 0, i*64, 32, 1, 1, 0, blend, 1);
 }
+for (var i = 1; i <= prev_hp; i++) {
+	var blend = c_white
+	draw_sprite_ext(sHP_Shard, 0, i*32, 112, 0.5, 0.5, 0, blend, 0.5);
+}
+
+for (var i = 1; i <= array_length(relics); i++) {
+	var blend = c_white
+	if (typeof(relics[i-1]) != "ptr") {
+		draw_sprite_ext(relics[i-1], 0, i*80, 162, 1, 1, 0, blend, 1);
+	}
+}
 
 for (var i = 1; i <= array_length(inventory); i++) {
 	var blend = c_white
 	if (typeof(inventory[i-1]) != "ptr") {
 		if oPlayer.prohibited blend = c_red
 		else blend = c_white
+		
 		draw_sprite_ext(inventory[i-1], 0, i*70, 992, 1, 1, 0, blend, 1);
+		if mystery draw_sprite_ext(sMysteryBox, 0, i*70, 992, 1, 1, 0, blend, 1);
 	}
 }

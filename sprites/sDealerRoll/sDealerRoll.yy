@@ -48,8 +48,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"gambaroom components",
-    "path":"folders/Sprites/gambaroom components.yy",
+    "name":"dealer",
+    "path":"folders/Sprites/gambaroom components/dealer.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

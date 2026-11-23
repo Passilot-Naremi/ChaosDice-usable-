@@ -1,7 +1,7 @@
 /// @description Insert description here
 // You can write your code in this editor
 // have an amogu ඞ
-if !inAnim && !instance_exists(oRoll) {
+if !inAnim && !instance_exists(oRoll) && !instance_exists(oGameOver_Tab) {
 	if oPlayer.surge oPlayer.hp--;
 	sprite_index = sDealerRoll;
 	image_index = 0;

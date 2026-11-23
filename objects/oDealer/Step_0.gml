@@ -1,4 +1,27 @@
-if oPlayer.risk sprite_index = sDealerSmug
+// RISK > COMEBACK
 
-if (sprite_index == sDealerRoll || sprite_index == sDealerSmug) inAnim = true
+if oPlayer.comeback {
+	if oPlayer.risk {
+		idle = sDealerSmug;
+		roll = sDealerRoll_Smug;
+	}
+	else {
+		idle = sDealerHuhh;
+		roll = sDealerRoll;
+	}
+}
+else {
+	if oPlayer.risk {
+		idle = sDealerSmug;
+		roll = sDealerRoll_Smug;
+	}
+	else {
+		idle = sDealer;
+		roll = sDealerRoll;
+	}
+}
+
+if (sprite_index == sDealerRoll) inAnim = true
 else inAnim = false
+
+if !inAnim sprite_index = idle

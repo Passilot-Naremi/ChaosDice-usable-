@@ -6,3 +6,5 @@ randomize();
 inAnim = false;
 result = 0;
 caramellCount = 0;
+
+idle = sDealer
