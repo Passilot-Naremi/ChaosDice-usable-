@@ -11,7 +11,7 @@ showering = false
 risk = 0
 until_pity = 5
 comeback = 0
-miracle = 0
+miracle = 2
 #endregion
 
 #region //status effects
@@ -19,7 +19,9 @@ surge = 0
 bleed = 0
 regen = 0
 prohibited = 0
-mystery = 1
+mystery = 0
+luck = 0
+finalstand = 0
 #endregion
 
 itemSeek = 0;

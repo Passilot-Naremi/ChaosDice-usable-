@@ -116,6 +116,7 @@
     {"id":{"name":"sGameover_Tab","path":"sprites/sGameover_Tab/sGameover_Tab.yy",},},
     {"id":{"name":"sGokuPng","path":"sprites/sGokuPng/sGokuPng.yy",},},
     {"id":{"name":"sHeyBaby","path":"sprites/sHeyBaby/sHeyBaby.yy",},},
+    {"id":{"name":"sHorseShoe","path":"sprites/sHorseShoe/sHorseShoe.yy",},},
     {"id":{"name":"sHP_Refill","path":"sprites/sHP_Refill/sHP_Refill.yy",},},
     {"id":{"name":"sHP_Shard","path":"sprites/sHP_Shard/sHP_Shard.yy",},},
     {"id":{"name":"sMysteryBox","path":"sprites/sMysteryBox/sMysteryBox.yy",},},

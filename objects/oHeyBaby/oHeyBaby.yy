@@ -14,7 +14,10 @@
     "name":"rolls",
     "path":"folders/Objects/rolls.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"oRoll",
+    "path":"objects/oRoll/oRoll.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

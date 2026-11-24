@@ -35,5 +35,9 @@ with oPlayer {
 	if mystery>0 mystery--
 	mystery = clamp(mystery, 0, 100)
 	
+	if miracle>0 && risk miracle--
+	else if miracle==0 Roll_Relic_Good()
+	miracle = clamp(miracle, 0, 100)
+	
 }
 global.scr++

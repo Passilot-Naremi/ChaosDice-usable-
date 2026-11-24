@@ -29,6 +29,24 @@ function Roll_Item() {
 		}
 	}
 }
+function Roll_Relic_Good() {
+	with oDealer {
+		for (var i = 0; i < array_length(oPlayer.relics); i++) {
+			var relic = choose(sSavingGrace, sHorseShoe);
+			if (oPlayer.relics[i] = pointer_null) {
+				oPlayer.relics[i] = relic;
+				switch relic {
+					case sHorseShoe: {
+						oPlayer.luck = 2
+						break;
+					}
+				}
+				break;
+			}
+		}
+	}
+	oPlayer.miracle = 2
+}
 
 function Roll_Death(killer) {
 	with oDealer {

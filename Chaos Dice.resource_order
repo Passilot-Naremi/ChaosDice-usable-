@@ -81,6 +81,7 @@
     {"name":"sGameover_Tab","order":1,"path":"sprites/sGameover_Tab/sGameover_Tab.yy",},
     {"name":"sGokuPng","order":6,"path":"sprites/sGokuPng/sGokuPng.yy",},
     {"name":"sHeyBaby","order":9,"path":"sprites/sHeyBaby/sHeyBaby.yy",},
+    {"name":"sHorseShoe","order":7,"path":"sprites/sHorseShoe/sHorseShoe.yy",},
     {"name":"sHP_Refill","order":1,"path":"sprites/sHP_Refill/sHP_Refill.yy",},
     {"name":"sHP_Shard","order":3,"path":"sprites/sHP_Shard/sHP_Shard.yy",},
     {"name":"sMysteryBox","order":6,"path":"sprites/sMysteryBox/sMysteryBox.yy",},

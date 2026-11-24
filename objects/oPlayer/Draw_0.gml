@@ -18,6 +18,10 @@ for (var i = 1; i <= array_length(relics); i++) {
 		draw_sprite_ext(relics[i-1], 0, i*80, 162, 1, 1, 0, blend, 1);
 	}
 }
+for (var i = 1; i < 2-miracle+1; i++) {
+	var blend = c_purple
+	draw_sprite_ext(sHP_Shard, 0, i*32, 224, 0.5, 0.5, 0, blend, 0.5);
+}
 
 for (var i = 1; i <= array_length(inventory); i++) {
 	var blend = c_white
