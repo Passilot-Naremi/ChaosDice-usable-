@@ -5,7 +5,7 @@
 if array_contains(relics, sSavingGrace) finalstand=1
 else finalstand=0
 
-if (hp <= 8 || until_pity <= 1) && !array_contains(relics, sHorseShoe) risk = 1
+if (hp <= 3 || until_pity <= 1) && !array_contains(relics, sHorseShoe) risk = 1
 else risk = 0
 
 if (hp <= 0 && alive) {
