@@ -53,6 +53,7 @@
     {"name":"rmMainMenu","order":1,"path":"rooms/rmMainMenu/rmMainMenu.yy",},
     {"name":"rmTest","order":4,"path":"rooms/rmTest/rmTest.yy",},
     {"name":"coinShower","order":1,"path":"scripts/coinShower/coinShower.yy",},
+    {"name":"risk","order":4,"path":"scripts/risk/risk.yy",},
     {"name":"scrFadeOut","order":3,"path":"scripts/scrFadeOut/scrFadeOut.yy",},
     {"name":"scrRolls","order":2,"path":"scripts/scrRolls/scrRolls.yy",},
     {"name":"snd10","order":1,"path":"sounds/snd10/snd10.yy",},
