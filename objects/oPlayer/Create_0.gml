@@ -22,6 +22,7 @@ prohibited = 0
 mystery = 0
 luck = 0
 finalstand = 0
+qte = -1
 #endregion
 
 itemSeek = 0;

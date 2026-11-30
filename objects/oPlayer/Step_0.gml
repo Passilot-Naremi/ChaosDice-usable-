@@ -2,10 +2,13 @@
 // You can write your code in this editor
 // have an amogu ඞ
 
+if qte > 0 qte--
+else if qte == 0 hp=0
+
 if array_contains(relics, sSavingGrace) finalstand=1
 else finalstand=0
 
-if (hp <= 8 || until_pity <= 1) && !array_contains(relics, sHorseShoe) risk = 1
+if (hp <= 3 || until_pity <= 1) && !array_contains(relics, sHorseShoe) risk = 1
 else risk = 0
 
 if (hp <= 0 && alive) {
@@ -26,14 +29,6 @@ if (hp <= 0 && alive) {
 					}
 				}
 				break
-			}
-		}
-		
-		oPlayer.relics[i] = pointer_null;
-		for (var i = 0; i < array_length(oPlayer.inventory) - 1; i++) {
-			if (oPlayer.inventory[i] == pointer_null) {
-				oPlayer.inventory[i] = oPlayer.inventory[i + 1];
-				oPlayer.inventory[i + 1] = pointer_null;
 			}
 		}
 	}

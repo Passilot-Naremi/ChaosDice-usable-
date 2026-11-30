@@ -1,0 +1,1 @@
+if oPlayer.qte oPlayer.qte--
