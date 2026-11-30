@@ -8,3 +8,7 @@ if !inAnim && !instance_exists(oRoll) && !instance_exists(oGameOver_Tab) {
 	inAnim = true;
 	alarm[0] = 1*fps;
 }
+
+if oPlayer.qte {
+	oPlayer.qte = -1
+}
