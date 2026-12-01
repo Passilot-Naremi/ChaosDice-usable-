@@ -10,14 +10,14 @@ function Roll_Caramell() {
 function Roll_FredBear() {
 	with oDealer {
 		audio_play_sound(snd2, 0, 0);
-		instance_create_layer(0, 0, "Instances_2", oFredbear);
+		instance_create_layer(0, 0, "Instances_2", oAri);
 	}
 }
 
 function Roll_RedBear() {
 	with oDealer {
 		audio_play_sound(snd2, 0, 0);
-		instance_create_layer(0, 0, "Instances_2", oRedbear);
+		instance_create_layer(0, 0, "Instances_2", oHannah);
 	}
 }
 
@@ -79,6 +79,6 @@ function Roll_Jackpot() {
 function Roll_Modifier(modif) {
 	with oDealer {
 		audio_play_sound(snd6, 0, 0);
-		instance_create_layer(room_width/2, room_height/2, "Instances_2", modif);
+		instance_create_layer(0, 0, "Instances_2", modif);
 	}
 }

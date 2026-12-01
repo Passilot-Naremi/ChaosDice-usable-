@@ -10,11 +10,11 @@ if oPlayer.risk < 67 { // low-risk: anything can happen
 		case 1: { Roll_FredBear(); oPlayer.until_pity = 5; break; }
 		case 2: { Roll_Item(); oPlayer.until_pity--; break; }
 		case 3: { Roll_Jackpot(); oPlayer.until_pity--; break; }
-		case 4: { Roll_Modifier(oSubaru); oPlayer.until_pity = 5; break; }
-		case 5: { Roll_Modifier(oGokuPng); oPlayer.until_pity--; break; }
+		case 4: { Roll_Modifier(oKya); oPlayer.until_pity = 5; break; }
+		case 5: { Roll_Modifier(oBacon); oPlayer.until_pity--; break; }
 		case 6: { Roll_RedBear(); oPlayer.until_pity = 5; break; }
-		case 7: { Roll_Modifier(oHeyBaby); oPlayer.until_pity--; break; }
-		case 8: { Roll_Modifier(oPoleff); oPlayer.until_pity--; break; }
+		case 7: { Roll_Modifier(oCrimson); oPlayer.until_pity--; break; }
+		case 8: { Roll_Modifier(oMunyu); oPlayer.until_pity--; break; }
 	}
 }
 else { // high-risk: game throws riskier things at you
@@ -22,7 +22,7 @@ else { // high-risk: game throws riskier things at you
 	switch result {
 		case 1: { Roll_FredBear(); break; }
 		case 2: { Roll_RedBear(); break; }
-		case 3: { Roll_Modifier(oSubaru); break; }
+		case 3: { Roll_Modifier(oKya); break; }
 	}
 	oPlayer.until_pity = 5;
 }

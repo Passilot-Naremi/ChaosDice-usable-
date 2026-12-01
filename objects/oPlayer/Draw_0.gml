@@ -30,6 +30,6 @@ for (var i = 1; i <= array_length(inventory); i++) {
 		else blend = c_white
 		
 		draw_sprite_ext(inventory[i-1], 0, i*70, 992, 1, 1, 0, blend, 1);
-		if mystery draw_sprite_ext(sMysteryBox, 0, i*70, 992, 1, 1, 0, blend, 1);
+		if mystery>0 draw_sprite_ext(sMysteryBox, 0, i*70, 992, 1, 1, 0, blend, 1);
 	}
 }

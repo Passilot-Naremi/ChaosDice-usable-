@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sFredbear",
-    "path":"sprites/sFredbear/sFredbear.yy",
+    "name":"sAri",
+    "path":"sprites/sAri/sAri.yy",
   },
   "spriteMaskId":null,
   "visible":true,

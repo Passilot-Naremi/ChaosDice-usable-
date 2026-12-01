@@ -1,0 +1,1 @@
+oPlayer.qte = 4*FRAMES
