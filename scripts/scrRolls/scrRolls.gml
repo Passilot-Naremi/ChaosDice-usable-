@@ -32,7 +32,15 @@ function Roll_Item() {
 function Roll_Relic_Good() {
 	with oDealer {
 		for (var i = 0; i < array_length(oPlayer.relics); i++) {
+			var valid = false
 			var relic = choose(sSavingGrace, sHorseShoe);
+			while (!valid) {
+				if !array_contains(oPlayer.relics, relic) {
+					valid = true
+					break
+				}
+				relic = choose(sSavingGrace, sHorseShoe);
+			}
 			if (oPlayer.relics[i] = pointer_null) {
 				oPlayer.relics[i] = relic;
 				switch relic {
@@ -62,7 +70,7 @@ function Roll_Jackpot() {
 		oPlayer.alarm[1] = 4*fps;
 		for (var j = 5; j > 0; j--) {
 			for (var i = 0; i <= array_length(oPlayer.inventory) - 1; i++) {
-				if (oPlayer.inventory[i] = pointer_null) {oPlayer.inventory[i] = choose(sSushiRoll, sSushiRoll, sHP_Refill, sBlockBlock); break;}
+				if (oPlayer.inventory[i] = pointer_null) {oPlayer.inventory[i] = choose(sSushiRoll, sSushiRoll, sHP_Refill); break;}
 			}
 		}
 	}

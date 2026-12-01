@@ -4,7 +4,7 @@
 
 oPlayer.prev_hp = oPlayer.hp;
 
-if !oPlayer.risk { // low-risk: anything can happen
+if oPlayer.risk < 67 { // low-risk: anything can happen
 	result = choose(1,2,3,4,5,6,7,8); // will have up to like 50 possible results
 	switch result {
 		case 1: { Roll_FredBear(); oPlayer.until_pity = 5; break; }
@@ -39,7 +39,7 @@ with oPlayer {
 	if luck>0 luck--
 	luck = clamp(luck, 0, 100)
 	
-	if miracle>0 && risk miracle--
+	if miracle>0 && risk >= 50 miracle--
 	else if miracle==0 Roll_Relic_Good()
 	miracle = clamp(miracle, 0, 100)
 	

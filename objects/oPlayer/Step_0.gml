@@ -46,3 +46,4 @@ if oPlayer.hp-oPlayer.prev_hp >= 5 oPlayer.comeback = 1
 else comeback = 0
 
 coinShower();
+risk = determineRisk();

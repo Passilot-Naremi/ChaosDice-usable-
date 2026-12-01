@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"risk",
+  "%Name":"scrRisk",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"risk",
+  "name":"scrRisk",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

@@ -1,9 +1,9 @@
-function compute_next_turn_risk(_alive, _hp, _prev_hp, _until_pity, _surge, _prohibited, _luck, _finalstand) {
+function determineRisk() {
     // 1. Deterministic game rules first (0.0% to 100.0%)
-    if (!_alive) return 100.0;
-    if (_luck > 0) return 0.0;               // Horseshoe removes all risk
-    if (_finalstand) return 0.0;             // Saving Grace revives on lethal hit
-    if (_hp <= 1 && _surge > 0) return 100.0; // Guaranteed death from surge
+    if (!oPlayer.alive) return 100.0;
+    if (oPlayer.luck > 0) return 0.0;               // Horseshoe removes all risk
+    if (oPlayer.finalstand) return 0.0;             // Saving Grace revives on lethal hit
+    if (oPlayer.hp <= 1 && oPlayer.surge > 0) return 100.0; // Guaranteed death from surge
 
     // 2. Trained parameters from ml/model_weights.json
     var _mean    = [
@@ -31,11 +31,11 @@ function compute_next_turn_risk(_alive, _hp, _prev_hp, _until_pity, _surge, _pro
 
     // 3. Clamped 5-feature input: [hp, until_pity, surge_active, prohibited_active, hp_delta]
     var _sample = [
-        clamp(_hp, 1, 8),
-        clamp(_until_pity, 0, 5),
-        (_surge > 0) ? 1 : 0,
-        (_prohibited > 0) ? 1 : 0,
-        clamp(_hp - _prev_hp, -7, 7)
+        clamp(oPlayer.hp, 1, 8),
+        clamp(oPlayer.until_pity, 0, 5),
+        (oPlayer.surge > 0) ? 1 : 0,
+        (oPlayer.prohibited > 0) ? 1 : 0,
+        clamp(oPlayer.hp - oPlayer.prev_hp, -7, 7)
     ];
 
     // 4. Standardized logistic regression -> 0.0 to 100.0%

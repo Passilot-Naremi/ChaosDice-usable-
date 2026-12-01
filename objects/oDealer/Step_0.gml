@@ -1,7 +1,7 @@
 // RISK > COMEBACK
 
 if oPlayer.comeback {
-	if oPlayer.risk {
+	if oPlayer.risk >= 67 {
 		idle = sDealerSmug;
 		roll = sDealerRoll_Smug;
 	}
@@ -11,7 +11,7 @@ if oPlayer.comeback {
 	}
 }
 else {
-	if oPlayer.risk {
+	if oPlayer.risk >= 67 {
 		idle = sDealerSmug;
 		roll = sDealerRoll_Smug;
 	}

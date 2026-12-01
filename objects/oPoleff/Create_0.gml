@@ -1,4 +1,4 @@
-oPlayer.qte = 3*fps
+oPlayer.qte = 4*FRAMES
 
 fade = false
-fade_inc = 0.02
+fade_inc = 0.04
