@@ -1,1 +1,1 @@
-oPlayer.qte = 4*FRAMES
+oPlayer.qte = 3*FRAMES
