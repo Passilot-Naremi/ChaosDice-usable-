@@ -1,0 +1,1 @@
+sprite_index = inventory[x/70-1]

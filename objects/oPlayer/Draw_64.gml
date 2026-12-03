@@ -29,7 +29,10 @@ for (var i = 1; i <= array_length(inventory); i++) {
 		if oPlayer.prohibited blend = c_red
 		else blend = c_white
 		
-		draw_sprite_ext(inventory[i-1], 0, i*70, 992, 1, 1, 0, blend, 1);
+		if (os_type == os_windows || os_type == os_macosx || os_type == os_linux)
+			draw_sprite_ext(inventory[i-1], 0, i*70, 992, 1, 1, 0, blend, 1);
+		else
+			instance_create_layer(i*70, 992, "Instances_2", oItem)
 		if mystery>0 draw_sprite_ext(sMysteryBox, 0, i*70, 992, 1, 1, 0, blend, 1);
 	}
 }

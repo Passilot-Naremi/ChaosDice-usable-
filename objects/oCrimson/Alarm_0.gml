@@ -1,0 +1,1 @@
+oPlayer.mystery = 2

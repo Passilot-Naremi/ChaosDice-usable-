@@ -42,6 +42,7 @@
     {"name":"oGameOver_Overlay","order":1,"path":"objects/oGameOver_Overlay/oGameOver_Overlay.yy",},
     {"name":"oGod","order":3,"path":"objects/oGod/oGod.yy",},
     {"name":"oHannah","order":9,"path":"objects/oHannah/oHannah.yy",},
+    {"name":"oItem","order":7,"path":"objects/oItem/oItem.yy",},
     {"name":"oJackpot_Inactive","order":5,"path":"objects/oJackpot_Inactive/oJackpot_Inactive.yy",},
     {"name":"oKya","order":6,"path":"objects/oKya/oKya.yy",},
     {"name":"oMunyu","order":11,"path":"objects/oMunyu/oMunyu.yy",},

@@ -36,3 +36,7 @@ relics[0] = pointer_null;
 relics[1] = pointer_null;
 relics[2] = pointer_null;
 relics[3] = pointer_null;
+
+base_w = 1920; // Match your first room's camera/viewport width
+base_h = 1080;  // Match your first room's camera/viewport height
+display_set_gui_size(base_w, base_h);

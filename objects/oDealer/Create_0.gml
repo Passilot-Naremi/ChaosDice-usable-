@@ -3,8 +3,13 @@
 // have an amogu ඞ
 randomize();
 
-inAnim = false;
 result = 0;
 caramellCount = 0;
 
-idle = sDealer
+inAnim = false;
+idle = sDealer;
+roll = sDealerRoll;
+
+sprite_index = idle;
+image_index = 0;
+image_speed = 1;

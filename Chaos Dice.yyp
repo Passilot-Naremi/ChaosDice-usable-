@@ -66,6 +66,7 @@
     {"id":{"name":"oGameOver_Tab","path":"objects/oGameOver_Tab/oGameOver_Tab.yy",},},
     {"id":{"name":"oGod","path":"objects/oGod/oGod.yy",},},
     {"id":{"name":"oHannah","path":"objects/oHannah/oHannah.yy",},},
+    {"id":{"name":"oItem","path":"objects/oItem/oItem.yy",},},
     {"id":{"name":"oJackpot_Inactive","path":"objects/oJackpot_Inactive/oJackpot_Inactive.yy",},},
     {"id":{"name":"oKya","path":"objects/oKya/oKya.yy",},},
     {"id":{"name":"oMunyu","path":"objects/oMunyu/oMunyu.yy",},},
