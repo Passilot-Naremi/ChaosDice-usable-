@@ -21,9 +21,10 @@ function Roll_RedBear() {
 function Roll_Item() {
 	with oDealer {
 		for (var i = 0; i <= array_length(oPlayer.inventory) - 1; i++) {
-			if (oPlayer.inventory[i] = pointer_null) {oPlayer.inventory[i] = choose(sSushiRoll, sSushiRoll, sHP_Refill); break;}
+			if (oPlayer.inventory[i] == noone) {oPlayer.inventory[i] = choose(sSushiRoll, sSushiRoll, sHP_Refill); break;}
 		}
 	}
+	show_debug_message("INVENTORY AFTER ROLL: " + string(oPlayer.inventory));
 }
 function Roll_Relic_Good() {
 	with oDealer {
@@ -37,7 +38,7 @@ function Roll_Relic_Good() {
 				}
 				relic = choose(sSavingGrace, sHorseShoe);
 			}
-			if (oPlayer.relics[i] = pointer_null) {
+			if (oPlayer.relics[i] = noone) {
 				oPlayer.relics[i] = relic;
 				switch relic {
 					case sHorseShoe: {
@@ -64,7 +65,7 @@ function Roll_Jackpot() {
 		oPlayer.alarm[1] = 4*fps;
 		for (var j = 5; j > 0; j--) {
 			for (var i = 0; i <= array_length(oPlayer.inventory) - 1; i++) {
-				if (oPlayer.inventory[i] = pointer_null) {oPlayer.inventory[i] = choose(sSushiRoll, sSushiRoll, sHP_Refill); break;}
+				if (oPlayer.inventory[i] == noone) {oPlayer.inventory[i] = choose(sSushiRoll, sSushiRoll, sHP_Refill); break;}
 			}
 		}
 	}

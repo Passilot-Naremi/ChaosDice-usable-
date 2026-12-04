@@ -26,7 +26,7 @@ else inAnim = false
 
 if !inAnim sprite_index = idle
 
-if CONFIRM {
+if CONFIRM&& !global.ui_tapped {
 	if !inAnim && !instance_exists(oRoll) && !instance_exists(oGameOver_Tab) {
 		if oPlayer.surge oPlayer.hp--;
 		sprite_index = roll;

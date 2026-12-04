@@ -23,12 +23,12 @@ function UseItem(itemNum) {
 	
 	if (StartingHP < oPlayer.hp) audio_play_sound(sndHeal, 1, false);
 	
-	if (!ItemKeep) oPlayer.inventory[itemNum] = pointer_null;
+	if (!ItemKeep) oPlayer.inventory[itemNum] = noone;
 	
 	for (var i = 0; i < array_length(oPlayer.inventory) - 1; i++) {
-		if (oPlayer.inventory[i] == pointer_null) {
+		if (oPlayer.inventory[i] == noone) {
 			oPlayer.inventory[i] = oPlayer.inventory[i + 1];
-			oPlayer.inventory[i + 1] = pointer_null;
+			oPlayer.inventory[i + 1] = noone;
 		}
 	}
 }

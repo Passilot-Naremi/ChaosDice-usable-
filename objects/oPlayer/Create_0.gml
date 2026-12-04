@@ -26,16 +26,16 @@ qte = -1
 #endregion
 
 itemSeek = 0;
-inventory[0] = pointer_null;
-inventory[1] = pointer_null;
-inventory[2] = pointer_null;
-inventory[3] = pointer_null;
-inventory[4] = pointer_null;
+inventory[0] = sSushiRoll;
+inventory[1] = sHP_Refill;
+inventory[2] = sSushiRoll;
+inventory[3] = noone;
+inventory[4] = noone;
 
-relics[0] = pointer_null;
-relics[1] = pointer_null;
-relics[2] = pointer_null;
-relics[3] = pointer_null;
+relics[0] = noone;
+relics[1] = noone;
+relics[2] = noone;
+relics[3] = noone;
 
 base_w = 1920; // Match your first room's camera/viewport width
 base_h = 1080;  // Match your first room's camera/viewport height
