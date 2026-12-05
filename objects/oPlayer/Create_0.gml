@@ -26,9 +26,9 @@ qte = -1
 #endregion
 
 itemSeek = 0;
-inventory[0] = sSushiRoll;
-inventory[1] = sHP_Refill;
-inventory[2] = sSushiRoll;
+inventory[0] = noone;
+inventory[1] = noone;
+inventory[2] = noone;
 inventory[3] = noone;
 inventory[4] = noone;
 

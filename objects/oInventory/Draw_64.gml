@@ -7,5 +7,6 @@ for (var i = 0; i < slot_count; i++) {
 	//draw_sprite(oPlayer.inventory[i], 0, s.x1, s.y1);
     if (oPlayer.inventory[i] != noone) {
         draw_sprite(oPlayer.inventory[i], 0, s.x1, s.y1);
+		if mystery>0 draw_sprite_ext(sMysteryBox, 0, i*70, 992, 1, 1, 0, blend, 1);
     }
 }
